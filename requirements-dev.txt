@@ -5,7 +5,7 @@
 pytest==9.1.1
 # Runs the suite across CPUs (`make test` and CI pass `-n auto` when it is present);
 # without it the suite runs serially and is still the same suite.
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
 
 # The floor's tools; .outcomebound/floor.json names the least version each needs. mypy
 # goes in beside pytest: it resolves the suite's `import pytest` from its own
